@@ -1,0 +1,234 @@
+/* Black + White + Gold Theme */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 64px;
+}
+
+body {
+  background-color: #050507;
+  color: #ffffff;
+  font-family: system-ui, sans-serif;
+  line-height: 1.65;
+}
+
+a {
+  color: #facc15;
+}
+
+a:hover {
+  color: #fde047;
+}
+
+.text-soft {
+  color: #e4e4e7;
+}
+
+.section-padding {
+  padding: 64px 0;
+}
+
+/* Navbar & Footer */
+.site-nav,
+.site-footer {
+  background: linear-gradient(90deg, #000000, #121216);
+  border-bottom: 1px solid #2e2610;
+}
+
+.site-footer {
+  border-bottom: none;
+  border-top: 1px solid #2e2610;
+}
+
+.site-nav .nav-link {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.site-nav .nav-link:hover {
+  color: #facc15;
+}
+
+/* Section Titles */
+.section-title {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 10px;
+  color: #ffffff;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 4px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #ca8a04, #facc15);
+}
+
+/* Hero */
+.hero-section {
+  background: radial-gradient(circle at top, #1f1a0a 0%, #050507 70%);
+  border-bottom: 1px solid #2e2610;
+}
+
+.hero-badge {
+  background: #181408;
+  color: #facc15;
+  border: 1px solid #a16207;
+  font-weight: 600;
+}
+
+.hero-name {
+  background: linear-gradient(90deg, #fde047, #facc15, #eab308);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-text {
+  max-width: 680px;
+  color: #e4e4e7;
+}
+
+.btn-gold {
+  background: linear-gradient(90deg, #ca8a04, #facc15);
+  border: none;
+  color: #09090b;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.btn-gold:hover {
+  color: #09090b;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(250, 204, 21, 0.3);
+}
+
+.btn-outline-gold {
+  border: 1px solid #facc15;
+  color: #facc15;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn-outline-gold:hover {
+  background-color: #facc15;
+  color: #09090b;
+}
+
+/* Section Backgrounds */
+.about-section,
+.projects-section {
+  background-color: #08080b;
+}
+
+.skills-section {
+  background: linear-gradient(135deg, #0b0b0f, #141108, #09090c);
+  border-top: 1px solid #2e2610;
+  border-bottom: 1px solid #2e2610;
+}
+
+.contact-section {
+  background: linear-gradient(135deg, #09090c, #171308, #050507);
+  border-top: 1px solid #2e2610;
+}
+
+/* Cards */
+.dark-card {
+  background: #111116;
+  border: 1px solid #2e2610;
+  color: #ffffff;
+}
+
+.summary-card {
+  background: linear-gradient(135deg, #121217, #1a160a);
+  border: 1px solid #3f3314;
+  border-top: 4px solid #facc15;
+  color: #ffffff;
+}
+
+/* Skills Pill Grid */
+.skill-pill {
+  background: #111116;
+  border: 1px solid #2e2610;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  min-height: 56px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+  transition: 0.2s ease;
+}
+
+.skill-pill:hover {
+  transform: translateY(-3px);
+  border-color: #facc15;
+  box-shadow: 0 8px 20px rgba(250, 204, 21, 0.2);
+}
+
+.skill-pill i {
+  font-size: 1.15rem;
+}
+
+.dj-mark {
+  color: #4ade80;
+  font-weight: 800;
+  font-family: monospace;
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+/* Projects */
+.project-card {
+  background: #111116;
+  border: 1px solid #2e2610;
+  border-top: 4px solid #facc15;
+  border-radius: 14px;
+  color: #ffffff;
+  transition: 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 30px rgba(250, 204, 21, 0.14) !important;
+}
+
+.project-img {
+  height: 190px;
+  object-fit: cover;
+  border: 1px solid #2e2610;
+}
+
+.tech-badge {
+  background-color: #1c1709;
+  color: #fde047;
+  border: 1px solid #715612;
+}
+
+/* Form inputs */
+.form-control {
+  background-color: #09090b;
+  border-color: #3f3314;
+  color: #ffffff;
+}
+
+.form-control::placeholder {
+  color: #a1a1aa;
+}
+
+.form-control:focus {
+  background-color: #09090b;
+  color: #ffffff;
+  border-color: #facc15;
+  box-shadow: 0 0 0 0.2rem rgba(250, 204, 21, 0.22);
+}

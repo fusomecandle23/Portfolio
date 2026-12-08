@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karthik V | Python Full Stack Developer</title>
+
+  <!-- Bootstrap 5 CSS & Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-dark site-nav sticky-top shadow-sm">
+    <div class="container py-1">
+      <a class="navbar-brand fw-bold text-warning" href="#home">Karthik V</a>
+      <div class="d-flex gap-3">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero-section py-5 text-center">
+    <div class="container py-4">
+      <span class="badge hero-badge rounded-pill px-3 py-2 mb-3">Python Full Stack Developer</span>
+      <h1 class="display-5 fw-bold mb-3">Hello, I'm <span class="hero-name">Karthik V</span></h1>
+      <p class="lead hero-text mx-auto mb-4">
+        Building responsive front-end interfaces with HTML, CSS, and Bootstrap,
+        powered by Python, Django, and SQL on the back end.
+      </p>
+      <a href="#projects" class="btn btn-gold rounded-pill px-4 py-2 me-2">View Projects</a>
+      <a href="#contact" class="btn btn-outline-gold rounded-pill px-4 py-2">Contact Me</a>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="section-padding about-section">
+    <div class="container text-center">
+      <h2 class="fw-bold section-title mb-4">About Me</h2>
+      <div class="row g-4 align-items-stretch text-start">
+        <div class="col-md-7">
+          <div class="card dark-card shadow-sm p-4 rounded-4 h-100 justify-content-center">
+            <p class="text-soft mb-0">
+              I am Karthik V, a Python Full Stack Developer passionate about building clean, responsive, and user-friendly web applications.
+              On the front end, I design structured layouts using HTML, CSS, and Bootstrap that look neat across different screen sizes.
+              On the back end, I work with Python and the Django framework to build reliable server-side logic and features.
+              I also use SQL databases to store, organize, and manage application data efficiently.
+              As a student developer, I enjoy combining front-end design with back-end programming to turn practical ideas into real projects.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-5">
+          <div class="card summary-card shadow-sm p-4 rounded-4 h-100">
+            <h3 class="h5 fw-bold text-warning mb-3">Profile Summary</h3>
+            <p class="mb-2"><strong>Name:</strong> Karthik V</p>
+            <p class="mb-2"><strong>Role:</strong> Python Full Stack Developer</p>
+            <p class="mb-2"><strong>Location:</strong> Kerala</p>
+            <p class="mb-2"><strong>Email:</strong> <a href="mailto:karthikvkarthik121@gmail.com">karthikvkarthik121@gmail.com</a></p>
+            <p class="mb-2"><strong>Front-End:</strong> HTML, CSS, Bootstrap</p>
+            <p class="mb-2"><strong>Back-End:</strong> Python, Django</p>
+            <p class="mb-2"><strong>Database:</strong> SQL</p>
+            <p class="mb-0"><strong>GitHub:</strong> <a href="https://github.com/" target="_blank">github.com</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section-padding skills-section">
+    <div class="container text-center">
+      <h2 class="fw-bold section-title mb-4">Skills</h2>
+      <div class="row g-3 justify-content-center">
+        <div class="col-6 col-md-4"><div class="skill-pill"><i class="bi bi-filetype-py text-success"></i> PYTHON</div></div>
+        <div class="col-6 col-md-4"><div class="skill-pill"><i class="bi bi-code-slash text-success"></i> HTML</div></div>
+        <div class="col-6 col-md-4"><div class="skill-pill"><i class="bi bi-filetype-css text-info"></i> CSS</div></div>
+        <div class="col-6 col-md-4"><div class="skill-pill"><i class="bi bi-bootstrap-fill text-primary"></i> BOOTSTRAP</div></div>
+        <div class="col-6 col-md-4"><div class="skill-pill"><span class="dj-mark">dj</span> DJANGO</div></div>
+        <div class="col-6 col-md-4"><div class="skill-pill"><i class="bi bi-database-fill text-danger"></i> SQL</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section-padding projects-section">
+    <div class="container text-center">
+      <h2 class="fw-bold section-title mb-5">PROJECTS</h2>
+      <div class="row g-4 justify-content-center text-start">
+
+        <!-- SoundScape -->
+        <div class="col-md-6 col-lg-5">
+          <div class="card project-card h-100 p-4 shadow-sm">
+            <h3 class="h4 fw-bold text-center text-warning mb-3">SoundScape</h3>
+            <img src="assets/soundscape.svg" class="img-fluid rounded-2 mb-3 project-img" alt="SoundScape app preview">
+            <p class="small text-soft">
+              SoundScape is a smart mobile application designed to identify bird species through their sounds using Artificial Intelligence and Machine Learning. The main objective of this project is to make bird identification easier, support biodiversity monitoring, and help users explore and understand the natural environment.
+            </p>
+            <p class="small text-soft">
+              The application allows users to record bird sounds and automatically identify different bird species using advanced machine learning models such as YAMNet and BirdNET v2.4. YAMNet acts as a preliminary filter to detect whether bird sounds are present, while BirdNET identifies the specific bird species.
+            </p>
+            <p class="small text-soft">
+              SoundScape is developed using Flutter and Dart for the frontend, Appwrite for backend services, and GetX for state management. TensorFlow Lite is used to run machine learning models. The application also supports offline recording using Hive local storage and automatically synchronizes data with the cloud when an internet connection becomes available.
+            </p>
+            <div class="d-flex flex-wrap gap-1 mt-auto pt-3 border-top border-secondary">
+              <span class="badge tech-badge">Flutter</span>
+              <span class="badge tech-badge">Dart</span>
+              <span class="badge tech-badge">Appwrite</span>
+              <span class="badge tech-badge">GetX</span>
+              <span class="badge tech-badge">TensorFlow Lite</span>
+              <span class="badge tech-badge">YAMNet &amp; BirdNET v2.4</span>
+              <span class="badge tech-badge">Hive</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cookspedia -->
+        <div class="col-md-6 col-lg-5">
+          <div class="card project-card h-100 p-4 shadow-sm">
+            <h3 class="h4 fw-bold text-center text-warning mb-3">Cookspedia</h3>
+            <img src="assets/cookspedia.svg" class="img-fluid rounded-2 mb-3 project-img" alt="Cookspedia webpage preview">
+            <p class="small text-soft">
+              Cookspedia is a recipe-themed food webpage designed to help food lovers explore dishes and meal ideas in a clean, organized layout.
+            </p>
+            <p class="small text-soft">
+              Built using HTML, CSS, and Bootstrap, the page features a simple navigation bar, a welcoming hero section, and responsive recipe cards that highlight different dishes and ingredients across both desktop and mobile screens.
+            </p>
+            <div class="d-flex flex-wrap gap-1 mt-auto pt-3 border-top border-secondary">
+              <span class="badge tech-badge">HTML</span>
+              <span class="badge tech-badge">CSS</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section-padding contact-section">
+    <div class="container">
+      <div class="col-md-8 col-lg-6 mx-auto text-center">
+        <h2 class="fw-bold section-title mb-3">Contact Me</h2>
+        <p class="text-soft mb-2">Feel free to reach out for collaborations or questions.</p>
+        <p class="small mb-4">
+          <i class="bi bi-geo-alt text-warning"></i> Kerala &nbsp;|&nbsp;
+          <i class="bi bi-envelope text-warning"></i> <a href="mailto:karthikvkarthik121@gmail.com">karthikvkarthik121@gmail.com</a> &nbsp;|&nbsp;
+          <i class="bi bi-github text-warning"></i> <a href="https://github.com/" target="_blank">GitHub</a>
+        </p>
+        <form class="card dark-card shadow p-4 rounded-4 text-start" action="mailto:karthikvkarthik121@gmail.com" method="post" enctype="text/plain">
+          <div class="mb-3">
+            <label for="name" class="form-label fw-semibold">Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Your name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label fw-semibold">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label fw-semibold">Message</label>
+            <textarea class="form-control" id="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold rounded-pill w-100 py-2">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer text-white text-center py-3">
+    <div class="container">
+      <p class="mb-0 small">&copy; 2026 Karthik V | Built with HTML, CSS &amp; Bootstrap</p>
+    </div>
+  </footer>
+
+</body>
+</html>
